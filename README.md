@@ -2,7 +2,7 @@
 
 A live, self-hosted mission-control status deck for your own websites - the kind of NOC screen you'd want on a wall-mounted monitor, running on a two-dollar shared-hosting plan.
 
-**Live: [bryanhamilton.info/ops](https://bryanhamilton.info/ops/)** - monitoring bryanhamilton.info and The DJ Calendar, built by [Bryan Hamilton](https://bryanhamilton.info/) with his AI co-worker Littlebird.
+**Live: [bryanhamilton.info/ops](https://bryanhamilton.info/ops/)** - monitoring bryanhamilton.info and The DJ Calendar, built by [Bryan Hamilton](https://bryanhamilton.info/) with Code Jesus, the name he gives only to code that's better than his own.
 
 ## What's on the deck
 
