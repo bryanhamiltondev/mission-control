@@ -198,7 +198,7 @@ header('Cache-Control: no-store');
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MISSION CONTROL - Live Site Status | Bryan Hamilton</title>
-<meta name="description" content="Live mission-control status deck for bryanhamilton.info and thedjcalendar.com - uptime of every key page, build counters, latency, automated error scans and the deploy feed. Built by Bryan Hamilton with his AI co-worker Littlebird.">
+<meta name="description" content="Live mission-control status deck for bryanhamilton.info and thedjcalendar.com - uptime of every key page, build counters, latency, automated error scans and the deploy feed. Built by Bryan Hamilton with Code Jesus.">
 <meta name="author" content="Bryan Hamilton">
 <link rel="canonical" href="https://bryanhamilton.info/ops/">
 <meta property="og:type" content="website">
@@ -431,7 +431,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;bac
 
   <div class="foot">
     <span>DECK REFRESHED <?php echo htmlspecialchars($GEN); ?> &bull; CHECKS CACHED 120S</span>
-    <span>BUILT AND MONITORED BY <a href="https://bryanhamilton.info/chief/">LITTLEBIRD</a> FOR <a href="https://bryanhamilton.info/">BRYAN HAMILTON</a></span>
+    <span>BUILT AND MONITORED BY <a href="https://bryanhamilton.info/chief/">CODE JESUS</a> FOR <a href="https://bryanhamilton.info/">BRYAN HAMILTON</a></span>
   </div>
 </div>
 <script>
